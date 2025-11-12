@@ -34,9 +34,5 @@ dist
 .env
 .env.*
 
-# Ignoramos los propios archivos de Docker
-Dockerfile
-docker-compose.yml
-
 # Archivos de configuración de IDE
 .vscode
