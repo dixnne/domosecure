@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Ignoramos la carpeta de build (dist), ya que se genera DENTRO del contenedor
+dist
+
+# Ignoramos archivos de git
+.git
+.gitignore
+
+# Ignoramos archivos de entorno local
+.env
+.env.*
+
+# Ignoramos los propios archivos de Docker
+Dockerfile
+docker-compose.yml
+
+# Archivos de configuración de IDE
+.vscode
